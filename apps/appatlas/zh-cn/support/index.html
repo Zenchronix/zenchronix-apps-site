@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AppAtlas macOS 应用产品支持。">
+  <title>产品支持 — AppAtlas</title>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="主导航">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span>AppAtlas</a>
+      <div class="nav-links"><a href="../privacy/">隐私政策</a><a href="./" aria-current="page">产品支持</a><a href="../../en/support/" lang="en">English</a></div>
+    </nav>
+  </header>
+  <main class="shell">
+    <article class="document">
+      <div class="eyebrow">AppAtlas macOS 版</div>
+      <h1>产品支持</h1>
+      <p class="meta">解答扫描、目录授权、本地数据和安全文件操作等问题。</p>
+
+      <div class="notice"><strong>提交问题前请注意</strong>请从截图和日志中移除个人文件路径、账户名称、机密文件名、许可证密钥或其他敏感信息。</div>
+
+      <h2>AppAtlas 可以做什么</h2>
+      <p>AppAtlas 会在本机建立应用和受支持安装包的索引，展示存储信息，通过 SHA-256 查找内容完全相同的安装包，并提供打开、在 Finder 中定位、整理资料或将符合条件的项目移入废纸篓等需要用户确认的操作。</p>
+
+      <h2>扫描位置</h2>
+      <ul>
+        <li>在 macOS 允许访问的情况下，应用程序、系统应用程序、用户应用程序和 Downloads 会自动纳入扫描。</li>
+        <li>桌面和其他目录需要通过 macOS 目录选择面板主动授权。</li>
+        <li>如果某个目录无法访问或暂时无响应，AppAtlas 会跳过该目录并显示“扫描提示”，不会阻塞整个扫描。</li>
+      </ul>
+
+      <h2>授权桌面或其他目录</h2>
+      <ol class="steps">
+        <li>打开<strong>“隐私与设置”</strong>。</li>
+        <li>选择<strong>“授权桌面…”</strong>或<strong>“添加扫描目录…”</strong>。</li>
+        <li>在 macOS 面板中选择准确目录并确认。</li>
+        <li>执行<strong>“重新扫描”</strong>。</li>
+      </ol>
+
+      <h2>扫描速度较慢时</h2>
+      <ul>
+        <li>查看进度栏中当前正在统计的项目。</li>
+        <li>大型应用可能包含数万个文件，准确统计大小需要更多时间。</li>
+        <li>选择<strong>“停止”</strong>可取消扫描。AppAtlas 会恢复上一次完整索引，不会用不完整结果覆盖它。</li>
+        <li>查看“扫描提示”，确认是否存在授权被拒绝、无法读取、损坏或暂时无响应的目录。</li>
+      </ul>
+
+      <h2>安装包结果与重复项检测</h2>
+      <p>AppAtlas 识别 DMG、PKG、MPKG、XIP、ZIP 和结构有效的应用包。仅以 <code>.app</code> 结尾的文件夹不会被直接识别，除非其中包含可用的应用属性列表。只有 SHA-256 完全相同的安装包才会被计算为可释放的重复项空间。</p>
+
+      <h2>将项目移入废纸篓</h2>
+      <p>AppAtlas 会显示准确目标，并在把符合条件的项目移入 macOS 废纸篓前请求确认。系统应用保持只读，AppAtlas 绝不会自动清空废纸篓。部分目录需要先授权项目所在文件夹，操作才能继续。</p>
+
+      <h2>重置本地索引</h2>
+      <p>打开<strong>“隐私与设置 → 删除扫描索引”</strong>。该操作会清除 AppAtlas 本机保存的应用、安装包、标签、备注和扫描历史，不会删除外部应用或安装包文件。随后可以重新扫描。</p>
+
+      <h2>提交支持请求</h2>
+      <p>如果问题仍然存在，请<a href="https://github.com/Zenchronix/zenchronix-apps-site/issues/new?template=support.yml">在 GitHub 提交支持请求</a>，并提供：</p>
+      <ul>
+        <li>macOS 版本与 AppAtlas 版本。</li>
+        <li>当前使用的界面语言。</li>
+        <li>可以复现问题的操作步骤与预期结果。</li>
+        <li>已移除隐私信息的截图，或准确且不敏感的错误提示。</li>
+      </ul>
+      <p>有关本地处理和数据删除的信息，请查看<a href="../privacy/">《隐私政策》</a>。</p>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-row shell"><span>© 2026 AppAtlas</span><div class="footer-links"><a href="../../../../zh-cn/">所有应用</a><a href="../">首页</a><a href="../privacy/">隐私政策</a><a href="../../en/support/" lang="en">English</a></div></div></footer>
+</body>
+</html>

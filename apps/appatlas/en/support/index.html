@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support information for AppAtlas for macOS.">
+  <title>Support — AppAtlas</title>
+  <link rel="icon" href="../../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../../assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../"><span class="brand-mark" aria-hidden="true"></span>AppAtlas</a>
+      <div class="nav-links"><a href="../privacy/">Privacy</a><a href="./" aria-current="page">Support</a><a href="../../zh-cn/support/" lang="en">Chinese</a></div>
+    </nav>
+  </header>
+  <main class="shell">
+    <article class="document">
+      <div class="eyebrow">AppAtlas for macOS</div>
+      <h1>Support</h1>
+      <p class="meta">Help with scanning, folder access, local data, and safe file actions.</p>
+
+      <div class="notice"><strong>Before sharing a report</strong>Please remove personal file paths, account names, confidential filenames, license keys, or other sensitive information from screenshots and logs.</div>
+
+      <h2>What AppAtlas does</h2>
+      <p>AppAtlas creates a local inventory of applications and supported installer files, displays storage information, finds identical installer files using SHA-256, and provides user-confirmed actions such as opening, revealing in Finder, organizing metadata, or moving eligible items to Trash.</p>
+
+      <h2>Scanning locations</h2>
+      <ul>
+        <li>Applications, System Applications, user Applications, and Downloads are included when macOS permits access.</li>
+        <li>Desktop and other folders require explicit selection through the macOS folder picker.</li>
+        <li>If a folder is unavailable or does not respond, AppAtlas skips it for that scan and displays a Scan Notice instead of blocking the entire scan.</li>
+      </ul>
+
+      <h2>Authorize Desktop or another folder</h2>
+      <ol class="steps">
+        <li>Open <strong>Privacy &amp; Settings</strong>.</li>
+        <li>Choose <strong>Authorize Desktop…</strong> or <strong>Add Scan Folder…</strong>.</li>
+        <li>Select the exact folder in the macOS panel and confirm.</li>
+        <li>Run <strong>Scan Again</strong>.</li>
+      </ol>
+
+      <h2>If a scan appears slow</h2>
+      <ul>
+        <li>Check the progress banner for the item currently being measured.</li>
+        <li>Large applications can contain tens of thousands of files and require additional time for accurate size calculation.</li>
+        <li>Select <strong>Stop</strong> to cancel. AppAtlas restores the previous completed index rather than replacing it with partial results.</li>
+        <li>Review Scan Notices for folders that were denied, unreadable, damaged, or temporarily unresponsive.</li>
+      </ul>
+
+      <h2>Installer results and duplicate detection</h2>
+      <p>AppAtlas recognizes DMG, PKG, MPKG, XIP, ZIP, and structurally valid application bundles. A folder merely ending in <code>.app</code> is not accepted unless it contains a usable application property list. Duplicate savings are reported only for installer files with identical SHA-256 hashes.</p>
+
+      <h2>Moving an item to Trash</h2>
+      <p>AppAtlas shows the exact target and requests confirmation before moving an eligible item to the macOS Trash. System applications remain read-only. AppAtlas never automatically empties the Trash. Some locations require you to authorize the containing folder before the operation can continue.</p>
+
+      <h2>Reset the local index</h2>
+      <p>Open <strong>Privacy &amp; Settings → Delete Scan Index</strong>. This clears AppAtlas's local applications, installers, tags, notes, and scan history without deleting external applications or installer files. You can run a new scan afterward.</p>
+
+      <h2>Submit a support request</h2>
+      <p>If the issue remains, <a href="https://github.com/Zenchronix/zenchronix-apps-site/issues/new?template=support.yml">open a GitHub support request</a> and include:</p>
+      <ul>
+        <li>Your macOS version and AppAtlas version.</li>
+        <li>The interface language in use.</li>
+        <li>Steps that reproduce the issue and the expected result.</li>
+        <li>A redacted screenshot or the exact non-sensitive error message.</li>
+      </ul>
+      <p>For information about local processing and data deletion, read the <a href="../privacy/">Privacy Policy</a>.</p>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="footer-row shell"><span>© 2026 AppAtlas</span><div class="footer-links"><a href="../../../../en/">All Apps</a><a href="../">Home</a><a href="../privacy/">Privacy</a><a href="../../zh-cn/support/" lang="en">Chinese</a></div></div></footer>
+</body>
+</html>

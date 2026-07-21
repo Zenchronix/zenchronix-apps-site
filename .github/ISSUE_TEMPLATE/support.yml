@@ -1,0 +1,61 @@
+name: Product support
+description: Ask for help with a Zenchronix application
+title: "[Support] "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Do not include personal file paths, confidential filenames, license keys, or other sensitive information.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Application
+      options:
+        - AppAtlas
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Application version
+      placeholder: "For example: 1.0"
+    validations:
+      required: true
+  - type: input
+    id: system-version
+    attributes:
+      label: System version
+      placeholder: "For example: macOS 15.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: interface-language
+    attributes:
+      label: Interface language
+      options:
+        - English
+        - Simplified Chinese
+        - Follow System
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include the steps, expected result, and actual result. Redact private information.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional context
+      description: Add a redacted screenshot or a non-sensitive error message if useful.
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed sensitive file paths, account names, confidential filenames, and license keys.
+          required: true

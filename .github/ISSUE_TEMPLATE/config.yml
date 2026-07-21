@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AppAtlas support guide
+    url: https://zenchronix.github.io/zenchronix-apps-site/apps/appatlas/en/support/
+    about: Read the English AppAtlas support guide before opening an issue.
+  - name: AppAtlas 中文支持
+    url: https://zenchronix.github.io/zenchronix-apps-site/apps/appatlas/zh-cn/support/
+    about: 提交问题前请先查看 AppAtlas 中文支持说明。
