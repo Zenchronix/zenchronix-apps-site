@@ -12,6 +12,10 @@ Each app uses a stable slug and separate language paths:
 - apps/appatlas/en/support/
 - apps/appatlas/zh-cn/privacy/
 - apps/appatlas/zh-cn/support/
+- apps/mneme/en/privacy/
+- apps/mneme/en/support/
+- apps/mneme/zh-cn/privacy/
+- apps/mneme/zh-cn/support/
 
 The root page and each app entry page choose English or Simplified Chinese from the browser language. Every localized policy and support page remains directly addressable and includes a manual language switch.
 

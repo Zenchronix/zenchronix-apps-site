@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Official privacy and support information for Mneme.">
+  <title>Mneme — Privacy and Support</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <script>
+    (function () {
+      var preferred = (navigator.languages && navigator.languages[0]) || navigator.language || "en";
+      window.location.replace(preferred.toLowerCase().indexOf("zh") === 0 ? "./zh-cn/" : "./en/");
+    }());
+  </script>
+</head>
+<body class="route-page">
+  <main class="card route-card">
+    <div class="eyebrow">Mneme · 我记得你</div>
+    <h1>Choose a language</h1>
+    <p>正在根据浏览器语言打开 Mneme 页面。你也可以手动选择语言。</p>
+    <div class="language-options">
+      <a class="button" href="./zh-cn/">简体中文</a>
+      <a class="button secondary" href="./en/">English</a>
+    </div>
+    <noscript><p>JavaScript is disabled. Please choose a language above.</p></noscript>
+  </main>
+</body>
+</html>
